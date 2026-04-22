@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediBot AI - Advanced Medical Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Floating Animation -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <h1>Medi<span>Bot</span> AI</h1>
+            </div>
+            <div class="status-indicator">
+                <div class="status-dot"></div>
+                <span>Online</span>
+            </div>
+        </header>
+
+        <!-- Chat Container with Glassmorphism -->
+        <div class="chat-container">
+            <!-- Welcome Message -->
+            <div class="message bot-message welcome-message">
+                <div class="bot-avatar">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <div class="message-content">
+                    <p><strong>MediBot AI:</strong> Hello! I'm your advanced medical assistant. I can analyze symptoms, prescriptions, and images to provide accurate diagnosis, treatment plans, and home remedies. Upload images or describe your symptoms!</p>
+                </div>
+            </div>
+
+            <!-- Chat Messages -->
+            <div id="chatMessages" class="chat-messages"></div>
+
+            <!-- Typing Indicator -->
+            <div id="typingIndicator" class="typing-indicator" style="display: none;">
+                <div class="bot-avatar">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <div class="typing-dots">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Section with Upload -->
+        <div class="input-section">
+            <div class="file-upload">
+                <input type="file" id="imageUpload" accept="image/*,.pdf,.jpg,.jpeg,.png" multiple>
+                <label for="imageUpload" class="upload-btn">
+                    <i class="fas fa-image"></i> Upload Image/Prescription
+                </label>
+                <div id="previewContainer"></div>
+            </div>
+            
+            <div class="text-input-container">
+                <textarea id="messageInput" placeholder="Describe your symptoms, upload prescription, or ask about treatment..." rows="2"></textarea>
+                <div class="input-actions">
+                    <button id="voiceBtn" class="voice-btn">
+                        <i class="fas fa-microphone"></i>
+                    </button>
+                    <button id="sendBtn" class="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
